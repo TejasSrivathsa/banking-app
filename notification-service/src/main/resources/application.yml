@@ -56,3 +56,22 @@ logging:
   level:
     com.banking.notificationservice: DEBUG
     org.apache.kafka: WARN
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info,env
+  endpoint:
+    health:
+      show-details: always
+  info:
+    app:
+      name: Notification Service
+      version: 1.0.0
+      description: Service responsible for sending banking notifications
+    company:
+      name: Banking App
+  health:
+    mail:
+      enabled: false
